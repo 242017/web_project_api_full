@@ -1,0 +1,84 @@
+.header {
+    max-width: 880px;
+    margin: auto;
+    border-bottom: 1px solid #545454;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .header__image {
+    margin: 0;
+    padding: 45px 0 41px;
+  }
+
+  .header__link,
+  .header__button {
+    color: #fff;
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 18px;
+    line-height: 22px;
+    text-decoration: none;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .header__link:hover,
+  .header__button:hover {
+    opacity: 0.6;
+  }
+
+  .header__user {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+  }
+
+  .header__email {
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .header__button {
+    color: #a9a9a9;
+  }
+  
+  @media screen and (min-width: 320px) and (max-width: 584px) {
+    .header {
+      max-width: 290px;
+    }
+
+    .header__image {
+      max-width: 130px;
+    }
+
+    .header__link,
+    .header__button,
+    .header__email {
+      font-size: 14px;
+      line-height: 17px;
+    }
+
+    .header__user {
+      align-items: flex-end;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 150px;
+    }
+
+    .header__email {
+      max-width: 150px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+  
+  @media screen and (min-width: 584px) and (max-width: 880px) {
+    .header {
+      max-width: 700px;
+    }
+  }
